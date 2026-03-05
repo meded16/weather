@@ -2,7 +2,7 @@
   "name": "Погода",
   "short_name": "Погода UZ",
   "description": "Простое приложение погоды для любого города",
-  "start_url": "./index.html",
+  "start_url": "./home.html",
   "display": "standalone",
   "background_color": "#0a0f28",
   "theme_color": "#5b8cff",
@@ -21,4 +21,5 @@
       "purpose": "any maskable"
     }
   ]
+
 }
